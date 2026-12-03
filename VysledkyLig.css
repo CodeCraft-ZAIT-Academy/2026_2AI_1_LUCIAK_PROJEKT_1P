@@ -1,0 +1,238 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #050b08, #101b14, #050505);
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+
+.header {
+    height: 85px;
+    padding: 0 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(144, 238, 144, 0.2);
+    background: rgba(0, 0, 0, 0.6);
+}
+
+.logo {
+    color: lightgreen;
+    font-size: 29px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.domov {
+    padding: 11px 25px;
+    background: transparent;
+    color: white;
+    border: 1px solid lightgreen;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.domov:hover {
+    background: lightgreen;
+    color: black;
+}
+
+
+.uvod {
+    text-align: center;
+    margin: 55px 0 45px;
+}
+
+.maly-nadpis {
+    color: lightgreen;
+    font-size: 13px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.uvod h1 {
+    font-size: 43px;
+    letter-spacing: 3px;
+    margin-bottom: 12px;
+}
+
+.popis {
+    color: #a5b5a9;
+    font-size: 16px;
+}
+
+.obsah {
+    width: 850px;
+    max-width: 92%;
+    margin: auto;
+}
+
+.nadpis-sekcie {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #344638;
+}
+
+.nadpis-sekcie h2 {
+    font-size: 21px;
+    color: lightgreen;
+}
+
+.nadpis-sekcie p {
+    color: #829187;
+    font-size: 13px;
+}
+
+
+.kolo {
+    background: #111a14;
+    border: 1px solid #344638;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+.kolo-nadpis {
+    background: #1c3022;
+    color: lightgreen;
+    padding: 16px 22px;
+    font-size: 17px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #344638;
+}
+
+
+.zapas {
+    display: grid;
+    grid-template-columns: 125px 1fr 75px 1fr 65px;
+    align-items: center;
+    gap: 10px;
+    padding: 17px 20px;
+    border-bottom: 1px solid rgba(144, 238, 144, 0.1);
+    transition: 0.3s;
+}
+
+.zapas:last-child {
+    border-bottom: none;
+}
+
+.zapas:hover {
+    background: #1c3022;
+}
+
+.cas {
+    color: #829187;
+    font-size: 12px;
+}
+
+.domaci {
+    text-align: right;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.hostia {
+    text-align: left;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.skore {
+    text-align: center;
+    background: #050b08;
+    color: lightgreen;
+    padding: 9px 5px;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: bold;
+    border: 1px solid #344638;
+}
+
+.stav {
+    color: lightgreen;
+    font-size: 11px;
+    text-align: right;                
+}
+
+
+.footer {
+    text-align: center;
+    color: #657568;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-top: 50px;
+    padding: 30px;
+}
+
+.obrazok{
+    padding: 5px;
+}
+
+.zapas img {
+    width: 30px; 
+    height: auto;
+    vertical-align: middle;
+    margin-right: 5px;
+}
+
+@media (max-width: 650px) {
+
+    .header {
+        padding: 0 5%;
+    }
+
+    .logo {
+        font-size: 21px;
+    }
+
+    .uvod h1 {
+        font-size: 30px;
+    }
+
+    .nadpis-sekcie {
+        flex-direction: column;
+        gap: 10px;
+        align-items: flex-start;
+    }
+
+    .zapas {
+        grid-template-columns: 1fr 55px 1fr;
+        gap: 7px;
+        padding: 15px 10px;
+    }
+
+    .cas {
+        grid-column: 1 / -1;
+        text-align: center;
+        margin-bottom: 5px;
+    }
+
+    .domaci {
+        font-size: 12px;
+    }
+
+    .hostia {
+        font-size: 12px;
+    }
+
+    .skore {
+        font-size: 15px;
+    }
+
+    .stav {
+        display: none;
+    }
+}
